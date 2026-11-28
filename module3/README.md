@@ -23,6 +23,8 @@
 adb logcat -d -s Module3Lifecycle:D '*:S'
 ```
 
+Для запуска UI-тестов используйте эмулятор Android 11 (API 30). На нём прошли все четыре сценария. На API 37 текущая версия Espresso завершает запуск тестов ошибкой доступа к `InputManager.getInstance`.
+
 TodoList использует три пакета. `data` читает `assets/todos.json`, преобразует DTO и хранит изменения статусов в памяти. `domain` содержит модель, контракт репозитория и два сценария. `presentation` обновляет состояние через ViewModel и отображает его на экранах Compose. При новом запуске процесса приложение снова считывает исходный JSON.
 
 Палитра Tonal Spot с исходным цветом `#5459AA` рассчитана библиотекой [Material Color Utilities](https://github.com/material-foundation/material-color-utilities). Шрифт Manrope взят из [Google Fonts](https://fonts.google.com/specimen/Manrope) и предоставляется по [SIL Open Font License](FONT-LICENSE.txt).
